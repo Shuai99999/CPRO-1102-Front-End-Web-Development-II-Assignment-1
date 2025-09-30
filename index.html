@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="Your Name" />
+    <meta name="description" content="Assignment 1 - Income Tax Calculator" />
+    <title>Income Tax Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Income Tax Calculator</h1>
+      <div>
+        <label for="income">Enter taxable income:</label>
+        <input type="number" id="income" />
+        <button id="btnCalculate">Calculate</button>
+        <label id="hint"></label>
+      </div>
+      <div>
+        <label for="deductions">Enter deductions:</label>
+        <input type="number" id="deductions" />
+      </div>
+      <div>
+        <label for="result">Income tax owed:</label>
+        <input type="number" id="result" readonly />
+        <button id="btnClear">Clear</button>
+      </div>
+    </div>
+    <div>
+      <button id="btnRestore">Restore Tax Records</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
