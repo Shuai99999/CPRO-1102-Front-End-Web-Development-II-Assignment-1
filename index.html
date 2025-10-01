@@ -2,33 +2,54 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <!-- Author of the document -->
     <meta name="author" content="Your Name" />
+    <!-- Brief description of the page -->
     <meta name="description" content="Assignment 1 - Income Tax Calculator" />
     <title>Income Tax Calculator</title>
+    <!-- Link to external CSS file for styling -->
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- Main container for the calculator -->
     <div class="container">
+      <!-- Page heading -->
       <h1>Income Tax Calculator</h1>
+
+      <!-- Section for entering taxable income -->
       <div>
         <label for="income">Enter taxable income:</label>
+        <!-- Input box for taxable income -->
         <input type="number" id="income" />
+        <!-- Button to calculate income tax -->
         <button id="btnCalculate">Calculate</button>
+        <!-- Hint label to display messages or tips -->
         <label id="hint"></label>
       </div>
+
+      <!-- Section for entering deductions -->
       <div>
         <label for="deductions">Enter deductions:</label>
+        <!-- Input box for deductions -->
         <input type="number" id="deductions" />
       </div>
+
+      <!-- Section for displaying the result -->
       <div>
         <label for="result">Income tax owed:</label>
+        <!-- Readonly input box to show calculated tax -->
         <input type="number" id="result" readonly />
+        <!-- Button to clear input fields and result -->
         <button id="btnClear">Clear</button>
       </div>
     </div>
+
+    <!-- Section for restoring previous tax records -->
     <div>
       <button id="btnRestore">Restore Tax Records</button>
     </div>
+
+    <!-- Link to external JavaScript file for functionality -->
     <script src="script.js"></script>
   </body>
 </html>
